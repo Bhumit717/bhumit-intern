@@ -1,0 +1,188 @@
+HTTrack3.49-2+htsswf+htsjava launched on Thu, 08 Jan 2026 22:53:03 at https://myjobgrow.com +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +*.gif +*.jpg +*.jpeg +*.png +*.tif +*.bmp +*.zip +*.tar +*.tgz +*.gz +*.rar +*.z +*.exe +*.mov +*.mpg +*.mpeg +*.avi +*.asf +*.mp3 +*.mp2 +*.rm +*.wav +*.vob +*.qt +*.vid +*.ac3 +*.wma +*.wmv
+myjobgrow.com
+(winhttrack -qir5C2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://myjobgrow.com -O1 "C:\My Web Sites\internship" +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +*.gif +*.jpg +*.jpeg +*.png +*.tif +*.bmp +*.zip +*.tar +*.tgz +*.gz +*.rar +*.z +*.exe +*.mov +*.mpg +*.mpeg +*.avi +*.asf +*.mp3 +*.mp2 +*.rm +*.wav +*.vob +*.qt +*.vid +*.ac3 +*.wma +*.wmv )
+
+
+
+Information, Warnings and Errors reported for this mirror:
+
+note:	the hts-log.txt file, and hts-cache folder, mmyjobgrow.comnsitive information,myjobgrow.com
+myjobgrow.commyjobgrow.com
+	such as username/password authentication for websimyjobgrow.comin this projectmyjobgrow.com
+myjobgrow.commyjobgrow.com
+	do not share these files/folders if you want thesemyjobgrow.comto remain privatemyjobgrow.com
+myjobgrow.com
+myjobgrow.commyjobgrow.com
+myjobgrow.commyjobgrow.com
+22:58:55	Error: 	"Not Found" (404) at link https://myjobgrow.com/wp-content/plugins/unlimitmyjobgrow.comelementor/assets/fonts/fa-brands-400.svg (from https://myjobgrow.com/wp-content/plugins/unlimited-addon-for-elementor/assets/css/fontawesome.min.css?ver=6.9)
+myjobgrow.com
+22:58:55	Error: 	"Not Found" (404) at link httpmyjobgrow.com.com/wp-content/plumyjobgrow.comd-addon-for-elementor/assets/fonts/fa-regular-400.svg (from https://myjobgrow.com/wp-content/plugins/unlimited-addon-for-elementor/assets/css/fontawesome.min.css?ver=6.9)
+myjobgrow.com
+22:58:55	Error: 	"Not Found" (404) at link httpmyjobgrow.com.com/wp-content/plumyjobgrow.comd-addon-for-elementor/assets/fonts/fa-solid-900.svg (from https://myjobgrow.com/wp-content/plugins/unlimited-addon-for-elementor/assets/css/fontawesome.min.css?ver=6.9)
+myjobgrow.com
+22:58:55	Error: 	"Not Found" (404) at link httpmyjobgrow.com.com/wp-content/plumyjobgrow.comd-addon-for-elementor/assets/img/drag.png (from https://myjobgrow.com/wp-content/plugins/unlimited-addon-for-elementor/assets/css/swiper.min.css?ver=6.9)
+myjobgrow.com
+22:58:55	Error: 	"Not Found" (404) at link httpmyjobgrow.com.com/wp-content/plumyjobgrow.comd-addon-for-elementor/assets/css/Flaticon.svg (from https://myjobgrow.com/wp-content/plugins/unlimited-addon-for-elementor/assets/css/flaticon.css?ver=6.9)
+myjobgrow.com
+22:59:05	Warning: 	Moved Permanently for https:myjobgrow.comom/?p=132myjobgrow.com
+myjobgrow.com
+22:59:05	Warning: 	File has moved from https://myjobgrow.com/?p=132 to https://myjobgrow.com/courses/artificial-intelligence/
+myjobgrow.com
+22:59:05	Error: 	"Bad Request" (400) at link htmyjobgrow.comow.com/wp-admin/admimyjobgrow.comtion=rest-nonce (from https://myjobgrow.com/courses/artificial-intelligence/)
+myjobgrow.com
+22:59:06	Error: 	"Not Found" (404) at link httpmyjobgrow.com.com/instructor/ (fmyjobgrow.comyjobgrow.com/instructor/mjgadmin/)
+myjobgrow.com
+22:59:06	Warning: 	Moved Permanently for https:myjobgrow.comom/?p=124myjobgrow.com
+myjobgrow.com
+22:59:06	Warning: 	File has moved from https://myjobgrow.com/?p=124 to https://myjobgrow.com/instructor/
+myjobgrow.com
+22:59:13	Warning: 	Moved Permanently for https:myjobgrow.comom/?p=141myjobgrow.com
+myjobgrow.com
+22:59:13	Warning: 	File has moved from https://myjobgrow.com/?p=141 to https://myjobgrow.com/courses/cloud-computing/
+myjobgrow.com
+22:59:13	Warning: 	Moved Permanently for https:myjobgrow.comom/?p=147myjobgrow.com
+myjobgrow.com
+22:59:13	Warning: 	File has moved from https://myjobgrow.com/?p=147 to https://mmyjobgrow.comcourses/data-science/
+myjobgrow.com
+22:59:13	Warning: 	Moved Permanently for https:myjobgrow.comom/?p=135myjobgrow.com
+myjobgrow.com
+22:59:13	Warning: 	File has moved from https://myjobgrow.com/?p=135 to https://myjobgrow.com/courses/machine-learning/
+myjobgrow.com
+22:59:13	Warning: 	Moved Permanently for https:myjobgrow.comom/?p=128myjobgrow.com
+myjobgrow.com
+22:59:13	Warning: 	File has moved from https://myjobgrow.com/?p=128 to https://myjobgrow.com/courses/web-development/
+myjobgrow.com
+22:59:13	Warning: 	Moved Permanently for https:myjobgrow.comom/?p=144myjobgrow.com
+myjobgrow.com
+22:59:13	Warning: 	File has moved from https://myjobgrow.com/?p=144 to https://myjobgrow.com/courses/android-app-development/
+myjobgrow.com
+22:59:13	Warning: 	Moved Permanently for https:myjobgrow.comom/?p=1085myjobgrow.com
+myjobgrow.com
+22:59:13	Warning: 	File has moved from https://myjobgrow.com/?p=1085 to https://myjobgrow.com/courses/ar-vr/
+myjobgrow.com
+22:59:13	Warning: 	Moved Permanently for https:myjobgrow.comom/?p=138myjobgrow.com
+myjobgrow.com
+22:59:13	Warning: 	File has moved from https://myjobgrow.com/?p=138 to https://mmyjobgrow.comcourses/cyber-security/
+myjobgrow.com
+22:59:13	Warning: 	Moved Permanently for https:myjobgrow.comom/?p=169myjobgrow.com
+myjobgrow.com
+22:59:13	Warning: 	File has moved from https://myjobgrow.com/?p=169 to https://myjobgrow.com/courses/data-analytics-business-analytics/
+myjobgrow.com
+22:59:13	Warning: 	Moved Permanently for https:myjobgrow.comom/?p=911myjobgrow.com
+myjobgrow.commyjobgrow.com
+22:59:13	Warning: 	File has moved from https://myjomyjobgrow.com911 to https://myjobgrow.com/courses/software-testing/myjobgrow.com
+myjobgrow.commyjobgrow.com
+22:59:14	Warning: 	Moved Permanently for https://mymyjobgrow.comp=986myjobgrow.com
+myjobgrow.commyjobgrow.com
+22:59:14	Warning: 	File has moved from https://mymyjobgrow.comp=986 to https://myjobgrow.com/courses/ui-ux-design/
+myjobgrow.commyjobgrow.com
+22:59:14	Warning: 	Moved Permanently for https://myjobgrow.com/?p=153
+myjobgrow.commyjobgrow.com
+22:59:14	Warning: 	File has moved from https://myjobgrow.commyjobgrow.comtps://myjobgrow.com/coursemyjobgrow.coming/
+myjobgrow.com
+22:59:14	Warning: 	Moved Permanently for https:myjobgrow.comom/?p=181myjobgrow.com
+myjobgrow.com
+22:59:14	Warning: 	File has moved from https://myjobgrow.com/?p=181 to https://mmyjobgrow.comcourses/iot-robotics/
+myjobgrow.com
+22:59:14	Warning: 	Moved Permanently for https:myjobgrow.comom/?p=1111myjobgrow.com
+myjobgrow.com
+22:59:14	Warning: 	File has moved from https://myjobgrow.com/?p=1111 to https://myjobgrow.com/courses/robotics/
+myjobgrow.com
+22:59:14	Warning: 	Moved Permanently for https:myjobgrow.comom/?p=150myjobgrow.com
+
+22:59:14	Warning: 	File has moved from https://myjobgrow.com/?p=150 to https://myjobgrow.com/courses/vlsi-design/
+
+22:59:14	Warning: 	Moved Permanently for https://myjobgrow.com/?p=178
+
+22:59:14	Warning: 	File has moved from https://myjobgrow.com/?p=178 to https://myjobgrow.com/courses/finance/
+
+22:59:14	Warning: 	Moved Permanently for https://myjobgrow.com/?p=948
+
+22:59:14	Warning: 	File has moved from https://myjobgrow.com/?p=948 to https://myjobgrow.com/courses/sap-for-beginners/
+
+22:59:14	Warning: 	Moved Permanently for https://myjobgrow.com/?p=864
+
+22:59:14	Warning: 	File has moved from https://myjobgrow.com/?p=864 to https://myjobgrow.com/courses/stock-market-investment/
+
+22:59:14	Warning: 	Moved Permanently for https://myjobgrow.com/?p=172
+
+22:59:14	Warning: 	File has moved from https://myjobgrow.com/?p=172 to https://myjobgrow.com/courses/digital-marketing/
+
+22:59:14	Warning: 	Moved Permanently for https://myjobgrow.com/?p=175
+
+22:59:14	Warning: 	File has moved from https://myjobgrow.com/?p=175 to https://myjobgrow.com/courses/hr/
+
+22:59:17	Warning: 	Moved Permanently for https://myjobgrow.com/?p=338
+
+22:59:17	Warning: 	File has moved from https://myjobgrow.com/?p=338 to https://myjobgrow.com/about/
+
+22:59:20	Warning: 	Moved Permanently for https://myjobgrow.com/?p=1381
+
+22:59:20	Warning: 	File has moved from https://myjobgrow.com/?p=1381 to https://myjobgrow.com/careers/
+
+22:59:46	Warning: 	Moved Permanently for https://myjobgrow.com/?p=318
+
+22:59:46	Warning: 	File has moved from https://myjobgrow.com/?p=318 to https://myjobgrow.com/contact/
+
+22:59:47	Warning: 	Moved Permanently for https://myjobgrow.com/?p=2566
+
+22:59:47	Warning: 	File has moved from https://myjobgrow.com/?p=2566 to https://myjobgrow.com/courses-new/
+
+22:59:47	Warning: 	Moved Permanently for https://myjobgrow.com/?p=3
+
+22:59:47	Warning: 	File has moved from https://myjobgrow.com/?p=3 to https://myjobgrow.com/privacy-policy/
+
+22:59:47	Warning: 	Moved Permanently for https://myjobgrow.com/?p=126
+
+22:59:47	Warning: 	File has moved from https://myjobgrow.com/?p=126 to https://myjobgrow.com/term-conditions/
+
+22:59:47	Warning: 	Moved Permanently for https://myjobgrow.com/?p=1496
+
+22:59:47	Warning: 	File has moved from https://myjobgrow.com/?p=1496 to https://myjobgrow.com/refund-policy/
+
+22:59:47	Error: 	"Not Found" (404) at link https://myjobgrow.com/wp-content/plugins/premium-addons-for-elementor/assets/plugins/premium-addons-for-elementor/assets/editor/fonts/pa-elements.eot?bvkp9k (from https://myjobgrow.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-css/premium-addons.min.css?ver=4.10.24)
+
+22:59:47	Error: 	"Not Found" (404) at link https://myjobgrow.com/wp-content/plugins/premium-addons-for-elementor/assets/plugins/premium-addons-for-elementor/assets/editor/fonts/pa-elements.ttf?bvkp9k (from https://myjobgrow.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-css/premium-addons.min.css?ver=4.10.24)
+
+22:59:47	Error: 	"Not Found" (404) at link https://myjobgrow.com/wp-content/plugins/premium-addons-for-elementor/assets/plugins/premium-addons-for-elementor/assets/editor/fonts/pa-elements.woff?bvkp9k (from https://myjobgrow.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-css/premium-addons.min.css?ver=4.10.24)
+
+22:59:47	Error: 	"Not Found" (404) at link https://myjobgrow.com/wp-content/plugins/premium-addons-for-elementor/assets/plugins/premium-addons-for-elementor/assets/editor/fonts/pa-elements.svg?bvkp9k (from https://myjobgrow.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-css/premium-addons.min.css?ver=4.10.24)
+
+22:59:48	Error: 	"Not Found" (404) at link https://myjobgrow.com/courses/feed/ (from https://myjobgrow.com/courses/)
+
+22:59:48	Warning: 	Moved Permanently for https://myjobgrow.com/instructor/mjgadmin/page/1/
+
+22:59:48	Warning: 	File has moved from https://myjobgrow.com/instructor/mjgadmin/page/1/ to https://myjobgrow.com/instructor/mjgadmin/
+
+22:59:48	Warning: 	Moved Permanently for https://myjobgrow.com/?p=3160
+
+22:59:48	Warning: 	File has moved from https://myjobgrow.com/?p=3160 to https://myjobgrow.com/unlocking-the-potential-the-benefits-of-choosing-cybersecurity-as-a-career/
+
+22:59:48	Error: 	"Method Not Allowed" (405) at link https://myjobgrow.com/xmlrpc.php (from https://myjobgrow.com/unlocking-the-potential-the-benefits-of-choosing-cybersecurity-as-a-career/)
+
+22:59:48	Warning: 	Moved Permanently for https://myjobgrow.com/?p=3165
+
+22:59:48	Warning: 	File has moved from https://myjobgrow.com/?p=3165 to https://myjobgrow.com/unlocking-the-potential-the-benefits-of-choosing-ai-as-a-career/
+
+22:59:48	Warning: 	Moved Permanently for https://myjobgrow.com/?p=3170
+
+22:59:48	Warning: 	File has moved from https://myjobgrow.com/?p=3170 to https://myjobgrow.com/unlocking-the-potential-the-benefits-of-choosing-digital-marketing-as-a-career/
+
+22:59:48	Warning: 	Moved Permanently for https://myjobgrow.com/?p=3175
+
+22:59:48	Warning: 	File has moved from https://myjobgrow.com/?p=3175 to https://myjobgrow.com/unlocking-the-potential-the-benefits-of-choosing-hr-as-a-career/
+
+22:59:48	Warning: 	Moved Permanently for https://myjobgrow.com/?p=3156
+
+22:59:48	Warning: 	File has moved from https://myjobgrow.com/?p=3156 to https://myjobgrow.com/unlocking-the-potential-the-benefits-of-choosing-web-development-as-a-career/
+
+22:59:48	Warning: 	Moved Permanently for https://myjobgrow.com/?p=1
+
+22:59:48	Warning: 	File has moved from https://myjobgrow.com/?p=1 to https://myjobgrow.com/unlocking-the-potential-the-benefits-of-choosing-data-science-as-a-career/
+
+
+
+HTTrack Website Copier/3.49-2 mirror complete in 6 minutes 45 seconds : 741 links scanned, 692 files written (48319342 bytes overall), 693 files updated [23459011 bytes received at 57923 bytes/sec], 35395236 bytes transferred using HTTP compression in 481 files, ratio 20%, 15.4 requests per connection
+
+(13 errors, 70 warnings, 0 messages)
+
